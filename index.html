@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Skillfi - Verify Skill Integrity and Accelerate Technical Learning. Modern Academic SaaS platform.">
+  <title>Skillfi • Enterprise Academic Infrastructure</title>
+  
+  <!-- Styling Foundations -->
+  <link rel="stylesheet" href="style.css">
+  
+  <!-- Chart.js CDN for beautiful, dark-themed charts -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  
+  <!-- Lucide Icons for high-fidelity iconography -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+  <!-- Futuristic Layout Backgrounds -->
+  <div class="grid-bg"></div>
+  <div class="glow-bg"></div>
+
+  <!-- Central Single Page App Frame -->
+  <div id="app-container">
+    
+    <!-- Unified Top Navigation Header -->
+    <header class="navbar" id="app-navbar">
+      <!-- Injected Dynamically by app.js -->
+    </header>
+
+    <!-- Dynamic Canvas View Mounting Point -->
+    <div id="app-body" style="flex: 1; display: flex; flex-direction: column;">
+      <!-- Views (Landing, Auth, Dashboards) Injected Here -->
+    </div>
+
+  </div>
+
+  <!-- Container for live floating WebSocket alerts -->
+  <div id="toast-container"></div>
+
+  <!-- Application Modules Loader -->
+  <script src="js/state.js"></script>
+  <script src="js/intelligence.js"></script>
+  <script src="js/events.js"></script>
+  <script src="js/views/landing.js"></script>
+  <script src="js/views/auth.js"></script>
+  <script src="js/views/student.js"></script>
+  <script src="js/views/teacher.js"></script>
+  <script src="js/views/admin.js"></script>
+  
+  <!-- Core Router & Bootstrapper -->
+  <script src="app.js"></script>
+
+</body>
+</html>
